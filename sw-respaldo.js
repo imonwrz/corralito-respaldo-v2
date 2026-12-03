@@ -1,5 +1,5 @@
 /* Corralito respaldo · trabajador sin internet: guarda la app en el celular la primera vez */
-const VERSION = 'corralito-respaldo-v2-2026-12-02c';
+const VERSION = 'corralito-respaldo-v2-2026-12-02d';
 const ARCHIVOS = [
   './', './index.html', './estilos.css', './respaldo.webmanifest',
   './js/herramientas.js', './js/iconos.js', './js/rancho-ejemplo.js', './js/asistentes.js', './js/app.js',
@@ -8,7 +8,7 @@ const ARCHIVOS = [
   './iconos/icon-maskable-512.png', './iconos/apple-touch-icon.png'
 ];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('corralito-respaldo-') && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
