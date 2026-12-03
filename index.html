@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corralito · El control de su rancho</title>
+<meta name="description" content="Corralito: el control de su rancho de borregos, fácil y sin internet.">
+<meta name="theme-color" content="#8F3A16">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Corralito">
+<link rel="manifest" href="respaldo.webmanifest">
+<link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="preload" href="fuente/AtkinsonHyperlegible-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fuente/AtkinsonHyperlegible-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra" id="barra">
+  <div class="logo" id="logoBarra"></div>
+  <div class="titulo"><b>Corralito</b><span id="nombreRancho">El control de su rancho</span></div>
+  <button class="btn-ico" id="btnVoz" type="button" aria-label="Escuchar la pantalla"></button>
+  <button class="btn-ico" id="btnSol" type="button" aria-label="Modo sol" aria-pressed="false"></button>
+</header>
+<div class="guardado" id="guardado" role="status" aria-live="polite"></div>
+<main id="pantalla" tabindex="-1"><p style="text-align:center;margin-top:3rem">Cargando su rancho…</p></main>
+<nav class="nav" id="nav" aria-label="Secciones">
+  <button type="button" data-ir="inicio" id="nav-inicio"></button>
+  <button type="button" data-ir="animales" id="nav-animales"></button>
+  <button type="button" data-ir="anotar" id="nav-anotar"></button>
+  <button type="button" data-ir="mas" id="nav-mas"></button>
+</nav>
+<noscript><p style="padding:1rem;font-size:1.25rem">Para usar Corralito, active JavaScript en su navegador.</p></noscript>
+<script src="js/herramientas.js"></script>
+<script src="js/iconos.js"></script>
+<script src="js/rancho-ejemplo.js"></script>
+<script src="js/asistentes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
