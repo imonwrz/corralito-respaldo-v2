@@ -1,5 +1,5 @@
 /* Corralito respaldo · trabajador sin internet: guarda la app en el celular la primera vez */
-const VERSION = 'corralito-respaldo-v2-2026-12-02a';
+const VERSION = 'corralito-respaldo-v2-2026-12-02b';
 const ARCHIVOS = [
   './', './index.html', './estilos.css', './respaldo.webmanifest',
   './js/herramientas.js', './js/iconos.js', './js/rancho-ejemplo.js', './js/asistentes.js', './js/app.js',
